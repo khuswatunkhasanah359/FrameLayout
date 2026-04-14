@@ -1,0 +1,38 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F8FB">
+
+    <!-- SOFT BLUE BACKGROUND (PASTEL) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="#DCE8FF" />
+
+    <!-- CARD UTAMA -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_margin="24dp"
+        android:layout_marginTop="120dp"
+        android:background="#FFFFFF"
+        android:elevation="6dp"
+        android:padding="18dp"
+        android:text="Focus Today"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A" />
+
+    <!-- SUBTEXT HALUS -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Keep things simple and clear"
+        android:textSize="13sp"
+        android:textColor="#8A8A8A"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="190dp" />
+
+</FrameLayout>
